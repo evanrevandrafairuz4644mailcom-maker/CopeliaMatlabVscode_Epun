@@ -1,0 +1,2 @@
+session,route,multi,detect,n_trash,in_bin,pct_in_bin,picked,first_try,pct_first_try,time_s,time_per_trash_s,path_m,stops,dump_stops,servo_moves,collisions,bins_moved,route_nn_m,route_2opt_m,reason
+1,2opt,1,camera,4,4,100.0,4,4,100.0,241.6,60.4,8.11082,4,2,0,1,0,5.32449,4.30299,semua sampah selesai diproses
